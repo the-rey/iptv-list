@@ -1,0 +1,26 @@
+name: Update playlist
+
+on:
+  schedule:
+    - cron: "17 21 * * *"   # every day around 04:17 Jakarta time
+  workflow_dispatch:         # adds a "Run workflow" button for manual runs
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build playlist
+        run: python3 update_playlist.py
+
+      - name: Save changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898729+github-actions[bot]@users.noreply.github.com"
+          git add my-channels.m3u
+          git diff --cached --quiet || git commit -m "Update playlist"
+          git push
