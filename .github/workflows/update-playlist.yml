@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: "17 21 * * *"   # every day around 04:17 Jakarta time
   workflow_dispatch:         # adds a "Run workflow" button for manual runs
+  push:                      # also runs right after you edit the channel list
+    paths:
+      - update_playlist.py
+      - .github/workflows/update-playlist.yml
 
 permissions:
   contents: write
