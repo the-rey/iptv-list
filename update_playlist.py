@@ -1,5 +1,5 @@
 """
-Builds my-channels.m3u from the iptv-org playlist.
+Builds channel-cp28.m3u from the iptv-org playlist.
 
 It downloads iptv-org's full channel list, keeps only the channels named
 in CHANNELS below, and saves them in that order. A GitHub Action runs this
@@ -10,7 +10,7 @@ import re
 import urllib.request
 
 SOURCE_URL = "https://iptv-org.github.io/iptv/index.m3u"
-OUTPUT_FILE = "my-channels.m3u"
+OUTPUT_FILE = "channel-cp28.m3u"
 
 # ---- Your channels ---------------------------------------------------------
 # Each line: ("Name for you", [what to match]).
