@@ -22,7 +22,7 @@ OUTPUT_FILE = "my-channels.m3u"
 # Channel IDs can be looked up at https://iptv-org.github.io (search a channel).
 
 CHANNELS = [
-    ("CNN International",       ["CNNInternational.us", "name:CNN International"]),
+    ("CNN International",       ["CNNInternational.us@Europe", "name:CNN International"]),
     ("BBC News North America",  ["BBCNews.uk@NorthAmerica", "name:BBC News North America"]),
     ("BBC One",                 ["BBCOne.uk@London"]),
     ("BBC Two",                 ["BBCTwo.uk"]),
