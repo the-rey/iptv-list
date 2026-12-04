@@ -24,6 +24,7 @@ OUTPUT_FILE = "channel-cp28.m3u"
 CHANNELS = [
     ("CNN International",       ["CNNInternational.us@Europe", "name:CNN International"]),
     ("BBC News North America",  ["BBCNews.uk@NorthAmerica", "name:BBC News North America"]),
+    ("Sky News",                ["SkyNews.ie", "SkyNews.uk", "name:Sky News"]),
     ("BBC One",                 ["BBCOne.uk@London"]),
     ("BBC Two",                 ["BBCTwo.uk"]),
     ("BBC Travel",              ["BBCTravel.us", "name:BBC Travel"]),
