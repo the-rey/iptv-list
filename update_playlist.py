@@ -25,6 +25,8 @@ CHANNELS = [
     ("CNN International",       ["CNNInternational.us@Europe", "name:CNN International"]),
     ("BBC News North America",  ["BBCNews.uk@NorthAmerica", "name:BBC News North America"]),
     ("Sky News",                ["SkyNews.ie", "SkyNews.uk", "name:Sky News"]),
+    ("Al Jazeera English",      ["AlJazeera.qa@English", "AlJazeera.qa@EnglishHD", "name:Al Jazeera English"]),
+    ("ABC News Live",           ["ABCNewsLive.us", "name:ABC News Live"]),
     ("BBC One",                 ["BBCOne.uk@London"]),
     ("BBC Two",                 ["BBCTwo.uk"]),
     ("BBC Travel",              ["BBCTravel.us", "name:BBC Travel"]),
