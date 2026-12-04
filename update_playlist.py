@@ -34,7 +34,6 @@ CHANNELS = [
     ("CBN News",                ["CBNNews.us"]),
     ("CBS News",                ["CBSNews247.us", "name:CBS News"]),
     ("Fox News",                ["FoxNewsChannel.us", "FoxNewsInternational.us"]),
-    ("Fox Sports",              ["FoxSports1.us", "FoxSports2.us", "name:Fox Sports"]),
 ]
 
 # Remove streams iptv-org tags "[Geo-blocked]" (regional/UK-only versions).
